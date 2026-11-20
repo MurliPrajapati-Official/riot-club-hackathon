@@ -257,5 +257,5 @@ export const STEPS = [
   { title: 'Show up', text: 'Bring your laptop on 31 October. We’ll handle the rest.' },
 ]
 
-// Glowstick light (used by GSAP, so it must be a literal value)
-export const GLOW = '0 0 18px 2px rgba(184,255,0,0.8), 0 0 60px 10px rgba(184,255,0,0.3)'
+// Glowstick light (used by GSAP, clean physical light, not overblown AI fog)
+export const GLOW = '0 0 10px rgba(0, 255, 163, 0.85), 0 0 22px rgba(0, 255, 163, 0.3)'

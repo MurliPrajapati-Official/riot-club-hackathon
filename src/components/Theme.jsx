@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useInView } from 'framer-motion'
 import { THEME } from '../content.js'
+import CrystalizedBall from './CrystalizedBall.jsx'
 
 // One word at a time: the six feelings the event is built around.
 export default function Theme() {
@@ -16,7 +17,24 @@ export default function Theme() {
 
   return (
     <section className="theme" id="theme" ref={ref}>
-      <p className="eyebrow">The theme</p>
+      <div className="theme-ball-bg" aria-hidden="true">
+        <CrystalizedBall
+          preset="aurora"
+          color="#00ffa3"
+          size={0.65}
+          strands={4}
+          crackle={0.5}
+          flares={0.4}
+          glow={0.6}
+          particleCount={10000}
+          fill={0.45}
+          motion="drift"
+          interactive={true}
+          hoverStrength={0.5}
+        />
+      </div>
+
+      <p className="eyebrow theme-eyebrow">The theme</p>
 
       <div className="theme-word" aria-live="polite">
         <AnimatePresence initial={false}>

@@ -78,7 +78,7 @@ export default function Event() {
       <Block eyebrow="Schedule" title="How the night runs.">
         <Schedule />
         <Reveal as="p" className="fine">
-          Timings are indicative and may shift slightly closer to the day.
+          Timings are indicative and may shift slightly closer to the day. All sessions take place in Delhi.
         </Reveal>
       </Block>
 
@@ -89,8 +89,8 @@ export default function Event() {
       <Block eyebrow="Awards" title="What you take home.">
         <Rows items={AWARDS} />
         <Reveal className="block-cta">
-          <Link className="btn" to="/register">
-            Register
+          <Link className="btn" to="/register" data-crosshair-target>
+            Register for Delhi
           </Link>
         </Reveal>
       </Block>

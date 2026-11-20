@@ -7,6 +7,7 @@ import { useGSAP } from '@gsap/react'
 import Intro from './components/Intro.jsx'
 import Nav from './components/Nav.jsx'
 import Footer from './components/Footer.jsx'
+import Crosshair from './components/Crosshair.jsx'
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Event from './pages/Event.jsx'
@@ -47,6 +48,15 @@ function Shell() {
 
   return (
     <>
+      <Crosshair
+        color="#00ffa3"
+        targetEffect="lock"
+        thickness={1}
+        opacity={0.85}
+        smoothing={0.25}
+        showCoordinates
+        clickPulse
+      />
       {!ready && <Intro onDone={() => setReady(true)} />}
       <Nav ready={ready} />
       <AnimatePresence

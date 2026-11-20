@@ -43,6 +43,8 @@ export default function Stats() {
         {STATS.map((s, i) => (
           <motion.div
             key={s.label}
+            className="stat-card"
+            data-crosshair-target
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.5 }}

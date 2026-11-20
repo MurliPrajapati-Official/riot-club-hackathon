@@ -15,7 +15,7 @@ export default function Intro({ onDone }) {
         .from('.stick', { scaleX: 0, duration: 1, ease: 'power3.inOut' })
         .to('.stick span:first-child', { rotate: -16, x: -5, duration: 0.4, ease: 'back.out(3)' }, '+=0.15')
         .to('.stick span:last-child', { rotate: 16, x: 5, duration: 0.4, ease: 'back.out(3)' }, '<')
-        .to('.stick span', { backgroundColor: '#B8FF00', boxShadow: GLOW, duration: 0.5 }, '<0.1')
+        .to('.stick span', { backgroundColor: '#00ffa3', boxShadow: GLOW, duration: 0.5 }, '<0.1')
         .from('.intro-word', { yPercent: 110, duration: 0.9, ease: 'power4.out' }, '-=0.2')
         .to({}, { duration: 0.6 })
         .to(root.current, { autoAlpha: 0, duration: 0.8, ease: 'power2.inOut' })
